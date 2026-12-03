@@ -1,5 +1,7 @@
-# Your Project's Title...
-Your project's description...
+[![Code checks](https://img.shields.io/github/actions/workflow/status/peterstolmar-vml/eds/main.yaml?branch=main&label=code%20checks&style=for-the-badge)](https://github.com/peterstolmar-vml/eds/actions/workflows/main.yaml)
+[![ESLint Security](https://img.shields.io/github/actions/workflow/status/peterstolmar-vml/eds/eslint-security.yaml?branch=main&label=eslint-security&style=for-the-badge)](https://github.com/peterstolmar-vml/eds/actions/workflows/eslint-security.yaml)
+
+This is a demonstration of AEM Edge Delivery Services
 
 ## Environments
 - Preview: https://main--eds--peterstolmar-vml.aem.page/
@@ -7,7 +9,7 @@ Your project's description...
 
 ## Documentation
 
-Before using the aem-boilerplate, we recommend you to go through the documentation on https://www.aem.live/docs/ and more specifically:
+https://www.aem.live/docs/ and more specifically:
 1. [Developer Tutorial](https://www.aem.live/developer/tutorial)
 2. [The Anatomy of a Project](https://www.aem.live/developer/anatomy-of-a-project)
 3. [Web Performance](https://www.aem.live/developer/keeping-it-100)
@@ -27,8 +29,16 @@ npm run lint
 
 ## Local development
 
-1. Create a new repository based on the `aem-boilerplate` template
-1. Add the [AEM Code Sync GitHub App](https://github.com/apps/aem-code-sync) to the repository
-1. Install the [AEM CLI](https://github.com/adobe/helix-cli): `npm install -g @adobe/aem-cli`
-1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
-1. Open the `eds` directory in your favorite IDE and start coding :)
+1. Clone this repository
+2. `npm install -g @adobe/aem-cli`
+3. `aem up`
+4. http://localhost:3000
+5. Develop in any IDE against this proxied AEM EDS site with live reload
+
+## Branch Preview
+
+Pushing a branch will create a separate site preview using the branch name:
+https://branch-name--eds--peterstolmar-vml.aem.page/
+
+Provide this and its main equivalent in the Pull Request to run PSI Performance
+tests evaluating the performance impact of the changes in the PR.
