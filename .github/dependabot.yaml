@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/" # Change if package.json is in a subfolder (e.g., "/frontend")
+    schedule:
+      interval: "weekly"
+      day: "friday" # Optional: defaults to a random day/time if omitted
+      time: "10:15"
+      timezone: "America/Los_Angeles"
+    cooldown:
+      default-days: 4 # Waits 4 days after a package release before opening a PR
+    groups:
+      minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+    open-pull-requests-limit: 10
