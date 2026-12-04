@@ -16,6 +16,15 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    labels:
+      - "ignore-psi-check"
+      - "dependabot"
+    pull-request-branch-name:
+      template: "{prefix}/{package_manager}/{dependency}-{version}"
+      separator: "-"
+      word-separator: "-"
+      branch-name-case: "lowercase"
+      max-length: 80
     ignore:
       # Pin ESLint to v8.x (blocks v9+)
       - dependency-name: "eslint"
